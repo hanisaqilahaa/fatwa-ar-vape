@@ -1,0 +1,21 @@
+FATWA AR: VAPE — DI SEBALIK SEBUAH SEDUTAN
+Projek Idārat al-Fatwā | Versi prototaip 1
+
+1. Ekstrak ZIP. Simpan semua fail dalam folder yang sama.
+2. Buka index.html dalam browser untuk melihat menu dan kuiz. Mod 3D memerlukan internet; mod kamera hendaklah dihoskan melalui HTTPS.
+3. Buka https://github.com/new, log masuk, cipta repositori PUBLIC bernama fatwa-ar-vape.
+4. Pilih Add file > Upload files. Muat naik semua fail di dalam folder ini (bukan ZIP atau folder induk). Commit changes.
+5. Settings > Pages > Build and deployment > Source: Deploy from a branch. Pilih main dan / (root). Save.
+6. Selepas GitHub mengesahkan deployment, salin alamat yang dipaparkan dalam Settings > Pages. Buka alamat itu menggunakan Chrome atau Safari. Jangan buka dalam pelayar dalaman aplikasi mesej jika kamera gagal.
+7. Cetak poster.png dalam saiz A4 atau papar marker.png pada skrin lain. Jangan potong bingkai hitam, jangan ubah nisbah dan elakkan pantulan.
+8. Tekan Buka kamera AR. Benarkan kamera, halakan pada marker dari jarak yang selesa. Gerakkan perlahan sehingga model muncul.
+9. Tekan Aerosol vape, Paru-paru dan Putar model untuk demonstrasi. Kembali ke menu untuk membaca fatwa dan menjawab kuiz.
+10. Jika mahu QR akses, gunakan alamat HTTPS sebenar yang telah diterbitkan. QR membuka laman, marker mengesan kedudukan objek 3D. Jangan tindih QR pada marker.
+
+SEMAKAN SEBELUM PEMBENTANGAN
+- Uji laman, izin kamera dan pengecaman marker menggunakan telefon sebenar.
+- Uji pencahayaan dan jarak. Jika gagal, semak HTTPS, sambungan internet, izin kamera dan penggunaan kamera belakang.
+- Cuba mod Lihat model 3D jika kamera gagal; ini bukan AR sebenar, hanya demonstrasi sandaran.
+- Projek menggunakan A-Frame 1.6.0 dan AR.js 3.4.7 dari CDN. Internet diperlukan. Marker custom menggunakan nisbah corak 0.5 dan fail marker.patt. Pengecaman fizikal belum diuji dalam persekitaran pembinaan.
+- Rujukan hukum: Warta P.U. (B) 585, 24 November 2021, Jadual halaman 2; tarikh fatwa 22 November 2021 dan mesyuarat 25 Ogos 2015. Bidang kuasa Wilayah-Wilayah Persekutuan. Sumber kesihatan tambahan: WHO dan CDC, pautan dalam laman.
+- Ilustrasi 3D bukan model klinikal, tidak menunjukkan tahap penyakit atau ramalan individu.
